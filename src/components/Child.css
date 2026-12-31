@@ -1,13 +1,13 @@
-.child {
+.ch {
   border: 2px solid blue;
-  width: 240px;
-  height: 195px;
-  margin: 20px;
-  padding: 10px;
-  text-align: center;
+  width: 250px;
+  height: 200px;
+  margin: 10px;
+  padding: 5px;
+  /* text-align: center; */
 }
 
-.child h2 {
+/* .child h2 {
   font-size: 24px;
   margin-top: 20px;
-}
+} */

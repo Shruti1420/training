@@ -13,13 +13,14 @@ function Parent() {
 
   return (
   <div className="parent">
+    Parent
     <h2>Name={name}</h2>
     <h2>Counter={counter}</h2>
 
-    <Child
-      myFn={changeName}
-      myCount={setCounter}
-      count={counter}
+    <Child 
+    // name="Shruti" 
+    myFn={changeName} 
+    myCount={setCounter} count={counter}
     />
   </div>
 );

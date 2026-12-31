@@ -4,13 +4,13 @@ import React, { Component } from "react";
 export class StateDemoWithClass extends Component {
 
   constructor() {
-    super();
+     super();
 
-    this.state = {
-      counter: 0,
-      msg: "Welcome"
-    };
-  }
+  this.state = {
+     counter: 0,
+     msg: "Welcome"
+   };
+   }
 
   componentDidMount() {
     document.title = `Clicked ${this.state.counter} times`;
@@ -21,31 +21,27 @@ export class StateDemoWithClass extends Component {
   }
 
   increment = () => {
-    this.setState({
-      counter: this.state.counter + 1
+  this.setState({
+    counter: this.state.counter + 1
     });
-  };
+    }
 
   decr = () => {
     this.setState({
       counter: this.state.counter - 1
     });
-  };
+  }
 
   render() {
     return (
       <div>
-        <h2>{this.state.msg}</h2>
+          <h2>{this.state.msg}</h2> 
 
-        <h2>Counter={this.state.counter}</h2>
+         <h2>Counter={this.state.counter}</h2> 
 
-        <button onClick={this.increment}>
-          Counter++
-        </button>
+        <button onClick={()=>this.increment()}>Counter++</button>
 
-        <button onClick={this.decr}>
-          Counter--
-        </button>
+        <button onClick={()=>this.decr()}>Counter--</button>
       </div>
     );
   }

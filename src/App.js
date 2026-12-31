@@ -1,37 +1,46 @@
-// import React from "react";
-// import "./App.css";
-// import Parent from "./components/Parent";
-// import Product from "./Product";
-// import ProductClass from "./ProductClass";
-// import { ProductList } from "./data";
-// import EventDemo from "./EventDemo";
+import React from "react";
+import "./App.css";
+import Parent from "./components/Parent";
+import Product from "./Product";
+import ProductClass from "./ProductClass";
+import { ProductList } from "./data";
+import EventDemo from "./EventDemo";
+import StateDemo from "./components/StateDemo";
+import StateDemoWithClass from "./components/StateDemoWithClass";
+import Clock from "./components/Clock";
+import UseRefDemo from "./components/UseRefDemo";
 
-// function App() {
+function App() {
   
-//   return (
-//     <div className="App">
-//       <h1>APP Component</h1>
-//       {/* {ProductList.map((p,index)=>
-//       <Product 
-//       pname={p.pname} 
-//       price={p.price} 
-//       soldBy={p.soldBy} 
-//       inStock={p.inStock}
-//       key={index}/>
-//       )} */}
-//       {/* {ProductList.map((p,index)=>
-//       <ProductClass
-//       pname={p.pname} 
-//       price={p.price} 
-//       soldBy={p.soldBy} 
-//       key={index} />
-//       )} */}
-//       <EventDemo/>
-//     </div>
-//   );
-// }
+  return (
+    <div className="App">
+      <h1>APP Component</h1>
+      {/* {ProductList.map((p,index)=>
+      <Product 
+      pname={p.pname} 
+      price={p.price} 
+      soldBy={p.soldBy} 
+      inStock={p.inStock}
+      key={index}/>
+      )} */}
+      {/* {ProductList.map((p,index)=>
+      <ProductClass
+      pname={p.pname} 
+      price={p.price} 
+      soldBy={p.soldBy} 
+      key={index} />
+      )} */}
+      {/* <EventDemo/> */}
+      {/* <StateDemo/> */}
+      {/* <StateDemoWithClass/> */}
+      {/* <Parent/> */}
+      {/* <Clock/> */}
+      <UseRefDemo/>
+    </div>
+  );
+}
 
-// export default App;
+export default App;
 
 
 // import React, { useState } from "react";
